@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "temeria_auth/__init__.py"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build]
+include = [
+    "temeria_auth/*"
+]
+
+[project]
+name = "temeria_auth"
+description = "Dummy Temeria Auth Library"
+readme = "README.md"
+dynamic = ["version"]
+requires-python = "==3.11.*"
+dependencies = [
+    "nilfgaard-crypto"
+]
+authors = [
+    { name = "Gorq", email = "gorq@gmail.com" },
+]
+keywords = ["gorq", "temeria-auth"]
+
+[project.optional-dependencies]
+
+[project.urls]
+Homepage = "https://github.com/murinmat/dummy-temeria-auth"
